@@ -1,0 +1,14 @@
+apiVersion: dapr.io/v1alpha1
+kind: Component
+metadata:
+  name: jetstream-pubsub
+spec:
+  type: pubsub.jetstream
+  version: v1
+  metadata:
+  - name: natsURL
+    value: "nats://nats.default.svc.cluster.local:4222"
+  - name: durableName
+    value: "wildcard-processor"
+  - name: queueGroupName
+    value: "wildcard-group"
