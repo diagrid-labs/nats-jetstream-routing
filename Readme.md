@@ -1,3 +1,6 @@
+> **Archived.** This repo is no longer maintained.
+> For pub/sub routing examples, see [dapr-pub-sub-deep-dive](https://github.com/diagrid-labs/dapr-pub-sub-deep-dive).
+
 #  Dapr + JetStream Wildcard Subscription
 
 
